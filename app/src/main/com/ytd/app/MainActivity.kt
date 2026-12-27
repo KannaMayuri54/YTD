@@ -35,6 +35,17 @@ class MainActivity : AppCompatActivity() {
     private var isEngineReady = false
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        Thread.setDefaultUncaughtExceptionHandler { _, throwable ->
+            try {
+                val logDir = File(
+                    Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS),
+                    "YTD"
+                ).apply { mkdirs() }
+                File(logDir, "crash.txt").writeText(throwable.stackTraceToString())
+            } catch (_: Exception) {
+            }
+        }
+
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
 
