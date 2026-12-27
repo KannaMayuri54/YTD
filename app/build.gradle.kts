@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.wni.downloader"
+    namespace = "com.ytd.app"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.wni.downloader"
+        applicationId = "com.ytd.app"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
@@ -45,7 +45,6 @@ dependencies {
     implementation("com.google.android.material:material:1.12.0")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1")
 
-    // Mesin yt-dlp + ffmpeg bawaan Android
     implementation("io.github.junkfood02.youtubedl-android:library:0.17.2")
     implementation("io.github.junkfood02.youtubedl-android:ffmpeg:0.17.2")
 }
