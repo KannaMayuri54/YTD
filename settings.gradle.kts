@@ -15,5 +15,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "TermuxDL-App"
+rootProject.name = "YTD"
 include(":app")
